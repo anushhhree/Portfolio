@@ -47,108 +47,97 @@ class Skill {
 
 class PortfolioData {
   // Personal Info
-  static const String name  = 'Alex Johnson';
-  static const String title = 'Flutter Developer & UI Designer';
+  static const String name  = 'Anushree KS';
+  static const String title = 'Btech CS Student';
   static const String intro =
-      'I build beautiful, cross-platform apps using Flutter. '
-      'Passionate about clean code, great UX, and open source.';
+      'Aspiring Python developer and data analyst with a passion for problem-solving and continuous learning.';
   static const String aboutMe =
-      "Hi! I'm Alex, a software developer with 3 years of experience building "
-      'mobile and web applications. I love solving real problems through elegant '
-      'code and intuitive design. When I\'m not coding, you\'ll find me hiking '
-      'or experimenting with new frameworks.';
+      "Hi! I'm Anushree KS, a B.Tech Computer Science student passionate about Python programming, data analytics, and software development."
+ 
+      ' I enjoy learning new technologies, building projects, and continuously improving my problem-solving skills as I work toward a career in tech.';
 
   // Education
-  static const String degree         = 'B.Sc. Computer Science';
-  static const String university     = 'State University of Technology';
-  static const String graduationYear = '2021';
+  static const String degree         = 'Btech. Computer Science';
+  static const String university     = 'APJ Abdul Kalam Technological University';
+  static const String graduationYear = '2028';
 
   // Contact
-  static const String email    = 'dev.aneess@gmail.com';
+  static const String email    = 'anushreeks007@gmail.com';
   static const String phone    = '+91 xxxxxxxxxx';
-  static const String linkedin = 'linkedin.com/in/aneesan';
-  static const String github   = 'github.com/erTesla';
+  static const String linkedin = 'linkedin.com/in/anushree-ks';
+  static const String github   = 'github.com/anushhhree';
 
   // Skills
   static const List<Skill> skills = [
-    Skill(name: 'Flutter',      category: 'Mobile'),
-    Skill(name: 'Dart',         category: 'Mobile'),
-    Skill(name: 'Firebase',     category: 'Backend'),
-    Skill(name: 'REST APIs',    category: 'Backend'),
-    Skill(name: 'React',        category: 'Web'),
+    Skill(name: 'Python',      category: 'Programming'),
+    Skill(name: 'C',         category: 'Programming'),
+    Skill(name: 'VS Code',     category: 'Tools'),
+    Skill(name: 'Flask',    category: 'Backend'),
+    Skill(name: 'SQL',        category: 'Database'),
     Skill(name: 'HTML & CSS',   category: 'Web'),
     Skill(name: 'Git & GitHub', category: 'Tools'),
-    Skill(name: 'Figma',        category: 'Design'),
+    Skill(name: 'Pandas',        category: 'Data Analytics'),
   ];
 
   // Projects
   static const List<Project> projects = [
     Project(
-      title: 'TaskFlow',
-      description: 'A productivity app with task boards, reminders, and team '
-          'collaboration built with Flutter and Firebase.',
-      technologies: ['Flutter', 'Firebase', 'Hive'],
-      imageLabel: 'TaskFlow',
+      title: 'Smart Queue Management System',
+      description: 'A web-based queue management system that reduces waiting time  '
+          'by allowing users to join queues online, track token status, and receive real-time updates.',
+      technologies: ['HTML', 'CSS', 'Javascript'],
+      imageLabel: 'Smart Queue Management System',
     ),
     Project(
-      title: 'WeatherNow',
-      description: 'A real-time weather app that fetches data from OpenWeather '
-          'API and displays animated forecasts.',
-      technologies: ['Flutter', 'REST API', 'Provider'],
-      imageLabel: 'WeatherNow',
+      title: 'Pet Adoption System',
+      description: 'A database-driven application that connects pet shelters with potential adopters.' 
+      'The system manages pet records, adoption requests, user information, and adoption status tracking to streamline the adoption process.',
+      technologies: ['SQL', 'MySQL', 'Database Design'],
+      imageLabel: 'Pet Adoption System',
     ),
     Project(
-      title: 'ShopLite',
-      description: 'A lightweight e-commerce app with product listings, cart, '
-          'and a mock checkout flow.',
-      technologies: ['Flutter', 'Dart', 'SQLite'],
-      imageLabel: 'ShopLite',
+      title: 'College Event Registration Form',
+      description:  'Developed a web-based college registration system using Flask that allows students' 
+      'to submit and manage registration details through a user-friendly interface.' 
+      'The application handles form validation, data processing, and efficient storage of student information.',
+      technologies: ['HTML', 'CSS', 'Flask'],
+      imageLabel: 'Registration Form',
     ),
     Project(
-      title: 'Portfolio Website',
-      description: 'This very portfolio! Built with Flutter Web as a '
-          'single-page application with smooth scrolling.',
+      title: 'Python Data Analysis Dashboard',
+      description: 'An interactive dashboard for analyzing datasets and visualizing trends through charts and reports.',
+      technologies: ['Python', 'Pandas', 'NumPy'],
+      imageLabel: 'Python Data Analysis Dashboard',
+    ),
+    Project(
+      title: 'Personal Portfolio Website',
+      description: 'A responsive portfolio website showcasing my skills, projects, and academic achievements',
       technologies: ['Flutter Web', 'Dart'],
-      imageLabel: 'Portfolio',
+      imageLabel: 'Personal Portfolio Website',
     ),
     Project(
-      title: 'FitTrack',
-      description: 'A fitness tracker that logs workouts, visualises progress '
-          'with charts, and sends daily reminders.',
-      technologies: ['Flutter', 'Firebase', 'fl_chart'],
-      imageLabel: 'FitTrack',
-    ),
-    Project(
-      title: 'NewsReader',
-      description: 'An RSS and news aggregator with category filters, '
-          'bookmarks, and offline reading support.',
-      technologies: ['Flutter', 'REST API', 'Bloc'],
-      imageLabel: 'NewsReader',
+      title: 'Library Management System',
+      description: 'A library management application for managing books, members, issue records,' 
+      'and returns through an intuitive interface.',
+      technologies: ['HTML', 'CSS', 'Javascript'],
+      imageLabel: 'Library System',
     ),
   ];
 
   // Experience
   static const List<Experience> experiences = [
     Experience(
-      company: 'TechCorp Solutions',
-      position: 'Junior Flutter Developer',
-      duration: 'Jun 2023 – Present',
-      description: 'Building and maintaining cross-platform mobile apps for '
-          'enterprise clients. Led the migration of a legacy Android app to Flutter.',
+      company: 'Pacelab',
+      position: 'Full Stack Intern',
+      duration: 'Jun 2026',
+      description: 'Developed a web-based college registration system using Flask.',
     ),
     Experience(
-      company: 'StartUp Hub',
-      position: 'Mobile Intern',
-      duration: 'Jan 2023 – May 2023',
-      description: 'Developed UI components for a React Native app and wrote '
-          'unit tests using Jest. Assisted in Firebase integration.',
-    ),
-    Experience(
-      company: 'Freelance',
-      position: 'Flutter Developer',
-      duration: '2021 – 2022',
-      description: 'Delivered three client projects: a restaurant ordering app, '
-          'a church events app, and a personal finance tracker.',
+      company: 'Oracle Academy',
+      position: 'Student Learner',
+      duration: 'March 2026',
+      description: 'Completed Oracle Academy courses in programming and database concepts,' 
+      'gaining hands-on experience with Java, SQL, and software development fundamentals.',
     ),
   ];
 }
