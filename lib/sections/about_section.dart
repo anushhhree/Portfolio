@@ -22,7 +22,7 @@ class AboutSection extends StatelessWidget {
     final bool isDesktop = MediaQuery.of(context).size.width >= 800;
 
     return Container(
-      color: Colors.white,
+      color: const Color.fromARGB(255, 249, 255, 252),
       padding: EdgeInsets.symmetric(
         horizontal: isDesktop ? 80 : 24,
         vertical: 60,
@@ -147,7 +147,7 @@ class AboutSection extends StatelessWidget {
         return Container(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
           decoration: BoxDecoration(
-            border: Border.all(color: Colors.blueGrey.shade300),
+            border: Border.all(color: const Color.fromARGB(255, 98, 109, 109)),
             borderRadius: BorderRadius.circular(20),
           ),
           child: Row(
@@ -158,7 +158,7 @@ class AboutSection extends StatelessWidget {
                 width: 8,
                 height: 8,
                 decoration: const BoxDecoration(
-                  color: Colors.blueGrey,
+                  color: Colors.indigo,
                   shape: BoxShape.circle,
                 ),
               ),

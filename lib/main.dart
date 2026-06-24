@@ -43,7 +43,8 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       // Global theme — students can change the seed color to personalise the app.
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey),
+        
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
         useMaterial3: true,
         // Default text theme for the whole app
         textTheme: const TextTheme(

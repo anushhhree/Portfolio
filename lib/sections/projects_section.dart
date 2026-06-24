@@ -24,7 +24,7 @@ class ProjectsSection extends StatelessWidget {
 
     return Container(
       // Slightly off-white background to visually separate from other sections
-      color: Colors.grey.shade50,
+      color: Color(0xFFF3F1F6),
       padding: EdgeInsets.symmetric(
         horizontal: isDesktop ? 80 : 24,
         vertical: 60,

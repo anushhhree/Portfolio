@@ -75,7 +75,7 @@ class HeroSection extends StatelessWidget {
     // Students: replace with CircleAvatar(backgroundImage: ...) to add a real photo.
     return CircleAvatar(
       radius: 100,
-      backgroundColor: Colors.blueGrey.shade200,
+      backgroundColor: Colors.deepPurpleAccent,
       child: const Icon(Icons.person, size: 100, color: Colors.white),
     );
   }

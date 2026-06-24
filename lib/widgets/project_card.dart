@@ -33,7 +33,7 @@ class ProjectCard extends StatelessWidget {
             Container(
               height: 140,
               width: double.infinity, // Fill the full card width
-              color: Colors.blueGrey.shade100,
+              color: const Color(0xFFF8FAFC),
               child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -95,7 +95,7 @@ class ProjectCard extends StatelessWidget {
                           tech,
                           style: const TextStyle(fontSize: 12),
                         ),
-                        backgroundColor: Colors.blueGrey.shade50,
+                        backgroundColor: const Color.fromARGB(255, 230, 202, 226),
                         padding: EdgeInsets.zero,
                         materialTapTargetSize:
                             MaterialTapTargetSize.shrinkWrap,

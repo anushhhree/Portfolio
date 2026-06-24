@@ -83,23 +83,22 @@ class PortfolioData {
   static const List<Project> projects = [
     Project(
       title: 'Smart Queue Management System',
-      description: 'A web-based queue management system that reduces waiting time  '
-          'by allowing users to join queues online, track token status, and receive real-time updates.',
+      description: 'A web-based queue management system that allows users to join queues online and track their token status in real time.'
+      'It helps reduce waiting time and makes queue handling more organized and efficient.',
       technologies: ['HTML', 'CSS', 'Javascript'],
       imageLabel: 'Smart Queue Management System',
     ),
     Project(
       title: 'Pet Adoption System',
-      description: 'A database-driven application that connects pet shelters with potential adopters.' 
-      'The system manages pet records, adoption requests, user information, and adoption status tracking to streamline the adoption process.',
+      description: 'A database application that helps connect pets with people who want to adopt them.' 
+      'It stores pet details, user information, and adoption requests, making the adoption process easy and organized.',
       technologies: ['SQL', 'MySQL', 'Database Design'],
       imageLabel: 'Pet Adoption System',
     ),
     Project(
       title: 'College Event Registration Form',
-      description:  'Developed a web-based college registration system using Flask that allows students' 
-      'to submit and manage registration details through a user-friendly interface.' 
-      'The application handles form validation, data processing, and efficient storage of student information.',
+      description:  'A web-based application developed using Flask that allows students to register online and manage their details.'
+      'It provides an easy-to-use interface, validates user input, and stores student information efficiently.',
       technologies: ['HTML', 'CSS', 'Flask'],
       imageLabel: 'Registration Form',
     ),

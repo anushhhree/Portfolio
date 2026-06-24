@@ -26,7 +26,7 @@ class SectionTitle extends StatelessWidget {
           style: const TextStyle(
             fontSize: 28,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: Color.fromARGB(255, 43, 104, 45),
           ),
         ),
 

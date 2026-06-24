@@ -23,7 +23,7 @@ class ExperienceSection extends StatelessWidget {
     final bool isDesktop = MediaQuery.of(context).size.width >= 800;
 
     return Container(
-      color: Colors.white,
+      color: const Color.fromARGB(255, 249, 255, 252),
       padding: EdgeInsets.symmetric(
         horizontal: isDesktop ? 80 : 24,
         vertical: 60,
